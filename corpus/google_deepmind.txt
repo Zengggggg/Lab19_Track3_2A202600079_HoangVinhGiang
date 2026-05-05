@@ -1,0 +1,4 @@
+Google là công ty con của Alphabet Inc, được sáng lập bởi Larry Page và Sergey Brin. 
+Vào năm 2014, Google đã mua lại DeepMind, một công ty AI có trụ sở tại London do Demis Hassabis đồng sáng lập. 
+Gần đây, Google đã sáp nhập bộ phận Google Brain và DeepMind để thành lập Google DeepMind nhằm đẩy nhanh việc phát triển mô hình Gemini. 
+Sundar Pichai, CEO của Google và Alphabet, khẳng định Gemini là nỗ lực khoa học lớn nhất của công ty từ trước đến nay.

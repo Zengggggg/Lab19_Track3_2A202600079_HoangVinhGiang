@@ -1,0 +1,4 @@
+OpenAI là một tổ chức nghiên cứu trí tuệ nhân tạo được thành lập vào tháng 12 năm 2015 bởi Sam Altman, Elon Musk và các nhà đầu tư khác. 
+Trụ sở chính của OpenAI đặt tại San Francisco. Sam Altman giữ chức vụ CEO của công ty. 
+Vào năm 2023, Microsoft đã công bố một khoản đầu tư mới trị giá hàng tỷ đô la vào OpenAI.
+Mối quan hệ này giúp Microsoft tích hợp các mô hình ngôn ngữ lớn như GPT-4 vào hệ sinh thái Azure và công cụ tìm kiếm Bing.
